@@ -1,5 +1,5 @@
 /* Service worker «Боровичи: Транспорт» — офлайн-кеш приложения (cache-first) */
-const CACHE = 'borovichi-transport-v2';
+const CACHE = 'borovichi-transport-v3';
 const ASSETS = [
   './',
   './index.html',
